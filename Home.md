@@ -2,7 +2,7 @@
 与创业有关的资源整理
 
 ### [项目创意](#项目创意)
-* something
+* [原创派](http://ycpai.com)
 
 ### [项目命名](#项目命名)
 * something
@@ -11,7 +11,10 @@
 * something
 
 ### [设计开发](#设计开发)
-* something
+* [github](http://github.com)
+* [bitbucket](http://www.bitbucket.com)
+* [codepen](http://codepen.io)
+
 
 ### [市场营销](#市场营销)
 
